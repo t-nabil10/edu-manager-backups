@@ -8083,6 +8083,15 @@
       "date": "2026-11-06",
       "note": "",
       "type": "Divers"
+    },
+    {
+      "id": "e_mwzjfe4m_40zfw",
+      "description": "Mois 11",
+      "category": "type_0",
+      "categoryName": "Électricité",
+      "amount": 34,
+      "date": "2026-11-27",
+      "note": ""
     }
   ]
 }
