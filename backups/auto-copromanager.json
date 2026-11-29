@@ -8092,6 +8092,19 @@
       "amount": 34,
       "date": "2026-11-27",
       "note": ""
+    },
+    {
+      "id": "e_mx1qs0yl_qp4md",
+      "description": "Mois 11",
+      "category": "type_1",
+      "categoryName": "Nettoyage",
+      "amount": 250,
+      "date": "2026-11-28",
+      "note": ""
     }
-  ]
+  ],
+  "_sync": {
+    "updatedAt": 1795950871012,
+    "device": "duewopg"
+  }
 }
