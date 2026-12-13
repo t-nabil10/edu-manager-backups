@@ -6864,6 +6864,66 @@
       "month": "2025-12",
       "status": "paid",
       "paidDate": "2025-12-05"
+    },
+    {
+      "id": "fw_mxm1h8yd_nyrd7",
+      "participantId": "fp_mwaoeakc_z2r4e",
+      "name": "Ahmed",
+      "apartment": "1",
+      "amount": 85,
+      "month": "2026-12",
+      "status": "paid",
+      "paidDate": "2026-12-13"
+    },
+    {
+      "id": "fw_mxm1h8yd_vtyys",
+      "participantId": "fp_mwaoefeh_n6nld",
+      "name": "Jamal",
+      "apartment": "2",
+      "amount": 85,
+      "month": "2026-12",
+      "status": "paid",
+      "paidDate": "2026-12-13"
+    },
+    {
+      "id": "fw_mxm1h8ye_qfjat",
+      "participantId": "fp_mwaoewj7_u801c",
+      "name": "Abdallah",
+      "apartment": "3",
+      "amount": 85,
+      "month": "2026-12",
+      "status": "paid",
+      "paidDate": "2026-12-13"
+    },
+    {
+      "id": "fw_mxm1h8ye_e743l",
+      "participantId": "fp_mwaof17b_ho632",
+      "name": "Nabil",
+      "apartment": "4",
+      "amount": 85,
+      "month": "2026-12",
+      "status": "paid",
+      "paidDate": "2026-12-13"
+    },
+    {
+      "id": "fw_mxm1h8ye_cjsr8",
+      "participantId": "fp_mwaof51j_hm78w",
+      "name": "Aarbi",
+      "apartment": "5",
+      "amount": 85,
+      "month": "2026-12",
+      "status": "paid",
+      "paidDate": "2026-12-13"
+    },
+    {
+      "id": "fw_mxm1h8ye_bnmzj",
+      "participantId": "fp_mwaof8sm_rihx2",
+      "name": "Amine",
+      "apartment": "6",
+      "amount": 85,
+      "month": "2026-12",
+      "status": "paid",
+      "paidDate": "2026-12-13"
     }
   ],
   "fibreParticipants": [
@@ -8174,7 +8234,7 @@
     }
   ],
   "_sync": {
-    "updatedAt": 1797178160459,
+    "updatedAt": 1797178172766,
     "device": "d6tx6z7"
   }
 }
