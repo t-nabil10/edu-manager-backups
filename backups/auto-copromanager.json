@@ -3789,8 +3789,8 @@
       "ownerId": "1762803543209",
       "month": "2026-12",
       "amount": 50,
-      "status": "pending",
-      "paidDate": "",
+      "status": "paid",
+      "paidDate": "2026-12-13",
       "createdAt": "2026-12-03"
     },
     {
@@ -3799,8 +3799,8 @@
       "ownerId": "1762803557351",
       "month": "2026-12",
       "amount": 50,
-      "status": "pending",
-      "paidDate": "",
+      "status": "paid",
+      "paidDate": "2026-12-13",
       "createdAt": "2026-12-03"
     }
   ],
@@ -8174,7 +8174,7 @@
     }
   ],
   "_sync": {
-    "updatedAt": 1797178157978,
+    "updatedAt": 1797178160459,
     "device": "d6tx6z7"
   }
 }
