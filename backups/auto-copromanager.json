@@ -3739,8 +3739,8 @@
       "ownerId": "1",
       "month": "2026-12",
       "amount": 50,
-      "status": "pending",
-      "paidDate": "",
+      "status": "paid",
+      "paidDate": "2026-12-13",
       "createdAt": "2026-12-03"
     },
     {
@@ -3749,8 +3749,8 @@
       "ownerId": "2",
       "month": "2026-12",
       "amount": 50,
-      "status": "pending",
-      "paidDate": "",
+      "status": "paid",
+      "paidDate": "2026-12-13",
       "createdAt": "2026-12-03"
     },
     {
@@ -3759,8 +3759,8 @@
       "ownerId": "3",
       "month": "2026-12",
       "amount": 50,
-      "status": "pending",
-      "paidDate": "",
+      "status": "paid",
+      "paidDate": "2026-12-13",
       "createdAt": "2026-12-03"
     },
     {
@@ -3769,8 +3769,8 @@
       "ownerId": "1762803073353",
       "month": "2026-12",
       "amount": 50,
-      "status": "pending",
-      "paidDate": "",
+      "status": "paid",
+      "paidDate": "2026-12-13",
       "createdAt": "2026-12-03"
     },
     {
@@ -3779,8 +3779,8 @@
       "ownerId": "1762803525020",
       "month": "2026-12",
       "amount": 50,
-      "status": "pending",
-      "paidDate": "",
+      "status": "paid",
+      "paidDate": "2026-12-13",
       "createdAt": "2026-12-03"
     },
     {
@@ -8174,7 +8174,7 @@
     }
   ],
   "_sync": {
-    "updatedAt": 1796290280233,
-    "device": "duewopg"
+    "updatedAt": 1797178157978,
+    "device": "d6tx6z7"
   }
 }
