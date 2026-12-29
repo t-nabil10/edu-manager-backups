@@ -8231,10 +8231,19 @@
       "amount": 250,
       "date": "2026-11-28",
       "note": ""
+    },
+    {
+      "id": "e_my8dri6b_rp0fd",
+      "description": "Mois 12",
+      "category": "type_0",
+      "categoryName": "Électricité",
+      "amount": 35,
+      "date": "2026-12-29",
+      "note": ""
     }
   ],
   "_sync": {
-    "updatedAt": 1797178172766,
-    "device": "d6tx6z7"
+    "updatedAt": 1798529057222,
+    "device": "dkkl9nj"
   }
 }
