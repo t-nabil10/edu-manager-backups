@@ -8240,10 +8240,19 @@
       "amount": 35,
       "date": "2026-12-29",
       "note": ""
+    },
+    {
+      "id": "e_my8dsl64_o1zjv",
+      "description": "Ménage",
+      "category": "type_1",
+      "categoryName": "Nettoyage",
+      "amount": 200,
+      "date": "2026-12-31",
+      "note": ""
     }
   ],
   "_sync": {
-    "updatedAt": 1798529057222,
+    "updatedAt": 1798529107758,
     "device": "dkkl9nj"
   }
 }
